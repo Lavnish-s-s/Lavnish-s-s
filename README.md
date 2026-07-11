@@ -1,10 +1,10 @@
 <h1 align="left">Lavnish Suvarna</h1>
 
-<h3 align="center">🔍 Data Explorer Turning Numbers into Narratives</h3>
+<h3 align="center">🔍 AI Project Manager Driving Data‑Powered Solutions</h3>
 
 ### About Me
 
-• Data Analyst at Neeco Global\
+• Associate Project Manager at Percipere\
 • B.E. in Electronics and Communication from the University of Mumbai
 
 ### How to reach me :
